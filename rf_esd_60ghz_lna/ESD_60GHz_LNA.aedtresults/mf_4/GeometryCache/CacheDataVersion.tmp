@@ -1,0 +1,13 @@
+$begin 'CacheDataVersion'
+	DataVersion=6
+$end 'CacheDataVersion'
+$begin 'VariableValues'
+	W_trace='7.5um'
+	S_spacing='14um'
+	L_rung='120um'
+	chamfer_c='5.8um'
+	M8_th='3.3um'
+	M7_th='0.9um'
+	Diel_th='10um'
+	L_series_match='72um'
+$end 'VariableValues'

@@ -1,0 +1,124 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000011, day=000000000023, hour=000000000010, min=000000000016, sec=000000000053)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000004564, lin=000000000103, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock2'
+	SolutionName='AdaptivePass'
+	SolutionID=97
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(60000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock2'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock6'
+	'SolutionKey(SimSetup=96, Instance=\'SetupDefinition\', Solution=-1, VersionID=0)'='SolutionBlock5'
+	'SolutionKey(SimSetup=96, Instance=\'SolutionDefinition\', Solution=104, VersionID=0)'='SolutionBlock4'
+	'SolutionKey(SimSetup=96, Instance=\'SolutionDefinition\', Solution=97, VersionID=0)'='SolutionBlock2'
+	'SolutionKey(SimSetup=96, Instance=\'SolutionDefinition\', Solution=98, VersionID=102)'='SolutionBlock3'
+$end 'BlockMapName'
+$begin 'SolutionBlock3'
+	SolutionName='LastAdaptive'
+	SolutionID=98
+	V=102
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(60000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock3'
+$begin 'SolutionBlock4'
+	SolutionName='Sweep_50_75GHz_Fine'
+	SolutionID=104
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(50000000000, 50200000000, 50400000000, 50600000000, 50800000000, 51000000000, 51200000000, 51400000000, 51600000000, 51800000000, 52000000000, 52200000000, 52400000000, 52600000000, 52800000000, 53000000000, 53200000000, 53400000000, 53600000000, 53800000000, 54000000000, 54200000000, 54400000000, 54600000000, 54800000000, 55000000000, 55200000000, 55400000000, 55600000000, 55800000000, 56000000000, 56200000000, 56400000000, 56600000000, 56800000000, 57000000000, 57200000000, 57400000000, 57600000000, 57800000000, 58000000000, 58200000000, 58400000000, 58600000000, 58800000000, 59000000000, 59200000000, 59400000000, 59600000000, 59800000000, 60000000000, 60200000000, 60400000000, 60600000000, 60800000000, 61000000000, 61200000000, 61400000000, 61600000000, 61800000000, 62000000000, 62200000000, 62400000000, 62600000000, 62800000000, 63000000000, 63200000000, 63400000000, 63600000000, 63800000000, 64000000000, 64200000000, 64400000000, 64600000000, 64800000000, 65000000000, 65200000000, 65400000000, 65600000000, 65800000000, 66000000000, 66200000000, 66400000000, 66600000000, 66800000000, 67000000000, 67200000000, 67400000000, 67600000000, 67800000000, 68000000000, 68200000000, 68400000000, 68600000000, 68800000000, 69000000000, 69200000000, 69400000000, 69600000000, 69800000000, 70000000000, 70200000000, 70400000000, 70600000000, 70800000000, 71000000000, 71200000000, 71400000000, 71600000000, 71800000000, 72000000000, 72200000000, 72400000000, 72600000000, 72800000000, 73000000000, 73200000000, 73400000000, 73600000000, 73800000000, 74000000000, 74200000000, 74400000000, 74600000000, 74800000000, 75000000000)
+		SolutionType=5
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock4'
+$begin 'SolutionBlock5'
+	SimSetupID=96
+	SimSetupName='Setup_60GHz_Opt'
+	VersionID=0
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	MeshAssemVersionID=0
+	$begin 'NextAssemVersionID'
+		NextUniqueID=1
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'ADP'
+	$end 'ADP'
+	$begin 'SU'
+	$end 'SU'
+	$begin 'MI'
+	$end 'MI'
+$end 'SolutionBlock5'
+$begin 'SolutionBlock6'
+	ProductName=''
+	CircuitName='Upgraded_Meander_JointMatching_v2'
+	VersionID=93
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=159
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='chamfer_c=\'5.7999999999999998um\' Diel_th=\'10um\' L_rung=\'120um\' L_series_match=\'72um\' M7_th=\'0.90000000000000002um\' M8_th=\'3.2999999999999998um\' S_spacing=\'14um\' W_trace=\'7.5um\'', ID=99)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	MeshAssemVersionID=92
+	$begin 'NextAssemVersionID'
+		NextUniqueID=93
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MI'
+	$end 'MI'
+	VersionID2=94
+$end 'SolutionBlock6'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock2(pos=370, lin=1, lvl=0)
+		SolutionBlock3(pos=1213, lin=26, lvl=0)
+		SolutionBlock4(pos=1571, lin=44, lvl=0)
+		SolutionBlock5(pos=3559, lin=62, lvl=0)
+		SolutionBlock6(pos=3905, lin=81, lvl=0)
+		BlockMapName(pos=726, lin=19, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=4564, lin=103, lvl=0)
+	$end '$index$'
+$end '$index$'

@@ -1,0 +1,124 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000011, day=000000000023, hour=000000000010, min=000000000016, sec=000000000052)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000005301, lin=000000000103, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='Meander_Inductor_3D'
+	VersionID=74
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=254
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='', ID=80)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	MeshAssemVersionID=76
+	$begin 'NextAssemVersionID'
+		NextUniqueID=77
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MI'
+	$end 'MI'
+	VersionID2=0
+$end 'SolutionBlock1'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=77, Instance=\'SetupDefinition\', Solution=-1, VersionID=0)'='SolutionBlock5'
+	'SolutionKey(SimSetup=77, Instance=\'SolutionDefinition\', Solution=78, VersionID=0)'='SolutionBlock3'
+	'SolutionKey(SimSetup=77, Instance=\'SolutionDefinition\', Solution=79, VersionID=83)'='SolutionBlock4'
+	'SolutionKey(SimSetup=77, Instance=\'SolutionDefinition\', Solution=85, VersionID=0)'='SolutionBlock2'
+$end 'BlockMapName'
+$begin 'SolutionBlock3'
+	SolutionName='AdaptivePass'
+	SolutionID=78
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(60000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock3'
+$begin 'SolutionBlock4'
+	SolutionName='LastAdaptive'
+	SolutionID=79
+	V=83
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(60000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock4'
+$begin 'SolutionBlock2'
+	SolutionName='Sweep_0_100GHz'
+	SolutionID=85
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(1000000000, 1495000000, 1990000000, 2485000000, 2980000000, 3475000000, 3970000000, 4465000000, 4960000000, 5455000000, 5950000000, 6445000000, 6940000000, 7435000000, 7930000000, 8425000000, 8920000000, 9415000000, 9910000000, 10405000000, 10900000000, 11395000000, 11890000000, 12385000000, 12880000000, 13375000000, 13870000000, 14365000000, 14860000000, 15355000000, 15850000000, 16345000000, 16840000000, 17335000000, 17830000000, 18325000000, 18820000000, 19315000000, 19810000000, 20305000000, 20800000000, 21295000000, 21790000000, 22285000000, 22780000000, 23275000000, 23770000000, 24265000000, 24760000000, 25255000000, 25750000000, 26245000000, 26740000000, 27235000000, 27730000000, 28225000000, 28720000000, 29215000000, 29710000000, 30205000000, 30700000000, 31195000000, 31690000000, 32185000000, 32680000000, 33175000000, 33670000000, 34165000000, 34660000000, 35155000000, 35650000000, 36145000000, 36640000000, 37135000000, 37630000000, 38125000000, 38620000000, 39115000000, 39610000000, 40105000000, 40600000000, 41095000000, 41590000000, 42085000000, 42580000000, 43075000000, 43570000000, 44065000000, 44560000000, 45055000000, 45550000000, 46045000000, 46540000000, 47035000000, 47530000000, 48025000000, 48520000000, 49015000000, 49510000000, 50005000000, 50500000000, 50995000000, 51490000000, 51985000000, 52480000000, 52975000000, 53470000000, 53965000000, 54460000000, 54955000000, 55450000000, 55945000000, 56440000000, 56935000000, 57430000000, 57925000000, 58420000000, 58915000000, 59410000000, 59905000000, 60400000000, 60895000000, 61390000000, 61885000000, 62380000000, 62875000000, 63370000000, 63865000000, 64360000000, 64855000000, 65350000000, 65845000000, 66340000000, 66835000000, 67330000000, 67825000000, 68320000000, 68815000000, 69310000000, 69805000000, 70300000000, 70795000000, 71290000000, 71785000000, 72280000000, 72775000000, 73270000000, 73765000000, 74260000000, 74755000000, 75250000000, 75745000000, 76240000000, 76735000000, 77230000000, 77725000000, 78220000000, 78715000000, 79210000000, 79705000000, 80200000000, 80695000000, 81190000000, 81685000000, 82180000000, 82675000000, 83170000000, 83665000000, 84160000000, 84655000000, 85150000000, 85645000000, 86140000000, 86635000000, 87130000000, 87625000000, 88120000000, 88615000000, 89110000000, 89605000000, 90100000000, 90595000000, 91090000000, 91585000000, 92080000000, 92575000000, 93070000000, 93565000000, 94060000000, 94555000000, 95050000000, 95545000000, 96040000000, 96535000000, 97030000000, 97525000000, 98020000000, 98515000000, 99010000000, 99505000000, 100000000000)
+		SolutionType=5
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock2'
+$begin 'SolutionBlock5'
+	SimSetupID=77
+	SimSetupName='Setup_60GHz'
+	VersionID=0
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	MeshAssemVersionID=0
+	$begin 'NextAssemVersionID'
+		NextUniqueID=1
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'ADP'
+	$end 'ADP'
+	$begin 'SU'
+	$end 'SU'
+	$begin 'MI'
+	$end 'MI'
+$end 'SolutionBlock5'
+$begin '$index$'
+	$begin '$index$'
+		BlockMapName(pos=822, lin=23, lvl=0)
+		SolutionBlock3(pos=1307, lin=30, lvl=0)
+		SolutionBlock4(pos=1663, lin=48, lvl=0)
+		SolutionBlock2(pos=2020, lin=66, lvl=0)
+		SolutionBlock5(pos=4959, lin=84, lvl=0)
+		SolutionBlock1(pos=370, lin=1, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=5301, lin=103, lvl=0)
+	$end '$index$'
+$end '$index$'

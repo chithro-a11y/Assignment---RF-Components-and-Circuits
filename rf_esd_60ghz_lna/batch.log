@@ -1,0 +1,26 @@
+ 
+Ansys Electronics Desktop Student Version 2025.2.4, Build: 2025-11-06 17:01:32
+Location: C:\Program Files\ANSYS Inc\ANSYS Student\v252\AnsysEM\ansysedtsv.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 10:15:09 AM  Nov 23, 2026
+Running as user : JODESK\johan
+Temp directory: C:\temp
+Project directory: C:\Users\johan\Documents\Ansoft
+[info] gRPC server started on port 63076 of local host. Only connections from the local host initiated by the same user are permitted.
+
+[warning] Project:ESD_60GHz_LNA, Design:Upgraded_Meander_JointMatching_v2 (Modal Network), Renormalizing the port impedance will not impact the field results if the 'Include Port Post Processing Effects' is disabled in Edit Sources. (10:15:41 AM  Nov 23, 2026)
+[warning] Project:ESD_60GHz_LNA, Design:Upgraded_Meander_JointMatching_v2 (Modal Network), Renormalizing the port impedance will not impact the field results if the 'Include Port Post Processing Effects' is disabled in Edit Sources. (10:15:42 AM  Nov 23, 2026)
+[error] Project:ESD_60GHz_LNA, Design:Upgraded_Meander_JointMatching_v2 (Modal Network), Script macro error: Optimetrics_Width_Parametric - Sweep count must be an integer without unit. (10:15:42 AM  Nov 23, 2026)
+ 
+Ansys Electronics Desktop Student Version 2025.2.4, Build: 2025-11-06 17:01:32
+Location: C:\Program Files\ANSYS Inc\ANSYS Student\v252\AnsysEM\ansysedtsv.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 10:16:40 AM  Nov 23, 2026
+Running as user : JODESK\johan
+Temp directory: C:\temp
+Project directory: C:\Users\johan\Documents\Ansoft
+[info] gRPC server started on port 50231 of local host. Only connections from the local host initiated by the same user are permitted.
+
+[warning] Project:ESD_60GHz_LNA, Design:Upgraded_Meander_JointMatching_v2 (Modal Network), Renormalizing the port impedance will not impact the field results if the 'Include Port Post Processing Effects' is disabled in Edit Sources. (10:16:52 AM  Nov 23, 2026)
+[warning] Project:ESD_60GHz_LNA, Design:Upgraded_Meander_JointMatching_v2 (Modal Network), Renormalizing the port impedance will not impact the field results if the 'Include Port Post Processing Effects' is disabled in Edit Sources. (10:16:52 AM  Nov 23, 2026)
+[error] Project:ESD_60GHz_LNA, Design:Upgraded_Meander_JointMatching_v2 (Modal Network), Script macro error: Optimetrics_Width_Parametric - Sweep count must be an integer without unit. (10:16:53 AM  Nov 23, 2026)

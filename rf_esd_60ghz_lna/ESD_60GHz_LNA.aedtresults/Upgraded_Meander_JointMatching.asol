@@ -1,0 +1,43 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000011, day=000000000023, hour=000000000010, min=000000000016, sec=000000000053)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000001099, lin=000000000026, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='Upgraded_Meander_JointMatching'
+	VersionID=237
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=247
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='chamfer_c=\'5.7999999999999998um\' Diel_th=\'10um\' L_rung=\'120um\' L_series_match=\'72um\' M7_th=\'0.90000000000000002um\' M8_th=\'3.2999999999999998um\' S_spacing=\'14um\' W_trace=\'7.5um\'', ID=67)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	MeshAssemVersionID=210
+	$begin 'NextAssemVersionID'
+		NextUniqueID=211
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MI'
+	$end 'MI'
+	VersionID2=0
+$end 'SolutionBlock1'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+$end 'BlockMapName'
+$begin '$index$'
+	$begin '$index$'
+		BlockMapName(pos=1028, lin=23, lvl=0)
+		SolutionBlock1(pos=370, lin=1, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=1099, lin=26, lvl=0)
+	$end '$index$'
+$end '$index$'
