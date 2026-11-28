@@ -13,9 +13,11 @@ Therefore, ESD protection is incorporated to protect sensitive electronic compon
 
 <img width="838" height="550" alt="Screenshot 2026-11-26 140329" src="https://github.com/user-attachments/assets/3bed59aa-ef81-4868-8fc8-fa83a1088b15" />
 
+
+
 ## Observation
 
-<img width="2400" height="1650" alt="Fig14_LNA_S_Parameters_Comparison" src="https://github.com/user-attachments/assets/476c2bc1-e5e9-4757-8e56-53d7786a1edb" />
+<img width="2400" height="1650" alt="Fig14_LNA_S_Parameters_Comparison" src="https://github.com/user-attachments/assets/476c2bc1-e5e9-4757-8e56-53d7786a1edb" />\
 <img width="2400" height="1650" alt="Upgraded_Fig2_S_Parameters_Wideband" src="https://github.com/user-attachments/assets/3c6950e8-5c20-4051-838e-b57650672f27" />
 
 
