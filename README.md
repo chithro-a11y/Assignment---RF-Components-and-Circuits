@@ -13,11 +13,14 @@ Therefore, ESD protection is incorporated to protect sensitive electronic compon
 
 <img width="838" height="550" alt="Screenshot 2026-11-26 140329" src="https://github.com/user-attachments/assets/3bed59aa-ef81-4868-8fc8-fa83a1088b15" />
 
+## HFSS Implementation
+We have also introduced a 3D electronic model in Ansys Electronics Desktop. It shows the on-chip metal structure (the spiral) over the substrate. At 60 GHz, wavelengths are about 5 mm in free space, so even small on-chip interconnects and inductors behave as distributed elements. For our first time using Ansys for RF work, we tried to combine the EM model with a circuit-level simulation in the Nexxim solver.
 
+<img width="1145" height="563" alt="WhatsApp Image 2026-11-25 at 23 39 15" src="https://github.com/user-attachments/assets/6057a816-798b-4c99-a079-eb680ee9670c" />
 
 ## Observation
 
-<img width="2400" height="1650" alt="Fig14_LNA_S_Parameters_Comparison" src="https://github.com/user-attachments/assets/476c2bc1-e5e9-4757-8e56-53d7786a1edb" />\
+<img width="2400" height="1650" alt="Fig14_LNA_S_Parameters_Comparison" src="https://github.com/user-attachments/assets/476c2bc1-e5e9-4757-8e56-53d7786a1edb" />
 <img width="2400" height="1650" alt="Upgraded_Fig2_S_Parameters_Wideband" src="https://github.com/user-attachments/assets/3c6950e8-5c20-4051-838e-b57650672f27" />
 
 
