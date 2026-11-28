@@ -11,6 +11,6 @@ Therefore, ESD protection is incorporated to protect sensitive electronic compon
 
 3. Biasing - Each MOSFET has its own gate voltage through a 5 kΩ resistor, which sets its operating point. VDD is 2.4 V,CS gate biased at around 0.6 V and the CG gate sits at 1.95 V.
 
-<img width="419" height="278" alt="Screenshot 2026-11-26 140329" src="https://github.com/user-attachments/assets/a4b85300-d9c7-442f-abdb-4f144d516a6d" />
+<img width="419" height="278" alt="Screenshot 2026-11-26 140329" src="https://github.com/user-attachments/assets/3bed59aa-ef81-4868-8fc8-fa83a1088b15" />
 
 ## Observation
